@@ -4,7 +4,7 @@ An agent skill for learning anything new (a field, a technology, a language, a c
 
 ## How it works
 
-Six steps, one per turn, each with a clear completion criterion:
+Six steps, one at a time, each with a clear completion criterion:
 
 1. **Anchor**: "Learn X, to do Y, as a diff from Z."
 2. **Diff**: a delta table marking each part as *same*, *known pattern*, *leaky* or *different/new*, backed by primary sources.
