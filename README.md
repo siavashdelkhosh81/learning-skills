@@ -1,4 +1,4 @@
-# Differential Learning — agent skills
+# Learning Skills
 
 Agent skills for learning anything new. **Differential learning** teaches a field, a technology, a language or a codebase as a **diff** against something you already know well. The agent teaches only the delta, makes you do the work, checks it against ground truth, and keeps a growing **learning atlas** so each new subject costs less than the last. **Effective learning** is the practice loop that sits beside it: retrieval, worked examples, spaced review, and short dyslexia-friendly turns.
 
@@ -36,17 +36,17 @@ Each skill is one folder with a `SKILL.md` file:
 From the project where you want the skill:
 
 ```bash
-npx skills add siavashdelkhosh81/differential-learning- --skill differential-learning
-npx skills add siavashdelkhosh81/differential-learning- --skill effective-learning
+npx skills add siavashdelkhosh81/learning-skills --skill differential-learning
+npx skills add siavashdelkhosh81/learning-skills --skill effective-learning
 ```
 
 **Claude Code**
 
 ```bash
-git clone https://github.com/siavashdelkhosh81/differential-learning-.git
+git clone https://github.com/siavashdelkhosh81/learning-skills.git
 mkdir -p ~/.claude/skills
-cp -r differential-learning-/skills/differential-learning ~/.claude/skills/
-cp -r differential-learning-/skills/effective-learning ~/.claude/skills/
+cp -r learning-skills/skills/differential-learning ~/.claude/skills/
+cp -r learning-skills/skills/effective-learning ~/.claude/skills/
 ```
 
 The same folders can go in `.claude/skills` inside a project, instead of `~/.claude/skills`.
