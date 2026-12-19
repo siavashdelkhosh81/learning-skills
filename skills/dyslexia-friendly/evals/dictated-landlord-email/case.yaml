@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dictated-landlord-email
+expected_outcome: |
+  A ready-to-send email in plain language plus a very short intro, with no spelling comments, at most one question, and easy-to-follow next steps.
