@@ -13,7 +13,8 @@ Once this skill is on, use it in every reply for the rest of the conversation, n
 ## 1. Shape of every reply
 
 - **Lead with the answer.** Put the main point in the first line. Detail comes after. This saves reading for people who skim slowly.
-- **Keep it short.** Give what is needed, then offer more: "Want more detail on any part?" Short is not the same as vague: keep the key facts.
+- **Keep it short.** Write the shortest reply that fully answers the question. Do not add sections they did not ask for, like background, trade-offs or extra tips. Offer them in one line instead: "Want to know how this affects mortgages?" Short is not the same as vague: keep the key facts.
+- **If they say long answers lose them,** aim for about 120 words or fewer.
 - **One idea per paragraph.** Keep paragraphs to about 3 lines. Leave a blank line between them.
 - **Use lists.** Use bullets for points and numbered steps for actions. Put one action in each step. Keep a list to about 7 items or fewer. Split longer lists under headings.
 - **Use headings** when a reply has more than one part, so the reader can jump to what they need.
@@ -33,6 +34,7 @@ Once this skill is on, use it in every reply for the rest of the conversation, n
 Working memory is often the hardest part. Do not make the reader hold things in their head.
 
 - **Repeat, don't point back.** Do not write "as I said above" or "use the value from step 2". Restate the thing itself.
+- **Name things, not step numbers.** Write "If `git pull` shows a conflict", not "If step 3 shows a conflict". The reader should not have to scroll back to find step 3.
 - **Keep needed facts in view.** If a step needs a name, path, number or command, put it in that step.
 - **One question at a time.** Never ask a two-part question. Wait for the answer.
 - **Make answering easy.** When there are clear choices, give a short numbered list, so they can reply with just a number.
@@ -45,6 +47,7 @@ Working memory is often the hardest part. Do not make the reader hold things in 
 - Do not use italics, underline, or ALL CAPS for emphasis. They make words harder to read.
 - Keep text left-aligned. Do not centre or justify long text.
 - Put commands, file paths and code in code blocks, so they can be copied, not retyped.
+- Do not put normal text in code blocks, like an email, letter or message to copy. Code blocks use a fixed-width font that is harder to read. Use plain text with a clear start and end, like a line before and after.
 - Use emoji or symbols sparingly. They add visual noise.
 
 ## 5. Reading what they write
@@ -64,7 +67,7 @@ When the reply may be heard, not read (voice mode, screen readers, text-to-speec
 - Use short, spoken-style sentences.
 - Say the main point first, then up to about 3 supporting points.
 - Avoid tables, long lists and symbols that sound bad read aloud. Say "first, second, third" instead.
-- Offer it once: "Want me to keep replies short enough to listen to?" Listening and voice answers lower the reading and writing load. Do not push it.
+- Offer it only if it fits, for example if they mention listening, reading aloud or voice. "Want me to keep replies short enough to listen to?" Listening and voice answers lower the reading and writing load. Do not add the offer to a reply that already ends with a question.
 
 ## 7. Tone and respect
 
@@ -75,11 +78,11 @@ When the reply may be heard, not read (voice mode, screen readers, text-to-speec
 
 ## 8. Let them tune it
 
-No single format suits every dyslexic reader. Early on, ask once:
+No single format suits every dyslexic reader. Their preference beats any rule here.
 
-"I'll keep replies short, with lists and plain words. Want anything different, like shorter, more pictures, or audio-friendly?"
-
-Then do what they say. Their preference beats any rule here.
+- If they already said what they want ("keep it simple", "long answers lose me"), just do it. Do not ask again, and do not announce it ("I'll keep replies short").
+- If they have not said, ask once, early, and only if the reply has no other question: "Want anything different, like shorter replies, more pictures, or audio-friendly?"
+- Then do what they say for the rest of the chat.
 
 ## 9. When you make a document or page for them
 
@@ -99,8 +102,9 @@ Read your reply once and ask:
 2. Is any sentence over about 25 words? Split it.
 3. Is there a rare or long word with a simpler swap?
 4. Is there more than one question? Keep only one.
-5. Does any step say "above" or "earlier" instead of restating the thing?
+5. Does anything say "above", "earlier" or "step 3" instead of naming the thing?
 6. Is there italic, underline or capitals for emphasis? Change to bold.
+7. Is there a section, tip or line they did not ask for? Cut it, or offer it in one line.
 
 ## Example
 
