@@ -6,7 +6,6 @@ Agent skills for learning anything new. **Differential learning** teaches a fiel
 
 - **differential-learning** — learn something new as a diff against a baseline you already know, and grow a learning atlas so the next subject costs less.
 - **effective-learning** — a retrieval-first, spaced, worked-example teaching loop, with one question at a time, voice answers, and no time pressure.
-- **dyslexia-friendly** — makes every reply easy to read and easy to hear: answer first, short sentences, common words, lists, one question at a time, and no spelling corrections.
 
 Use them together. Differential learning decides what is new. Effective learning decides how to practise it.
 
@@ -25,25 +24,12 @@ Six steps, one at a time, each with a clear completion criterion:
 
 Teach one chunk at a time. Start from a worked example, then make the learner recall, explain it back, and mix in older problems. Fix the wrong model, not just the wrong answer. Space the review. Voice answers are fine, spelling is not marked, and there is no clock.
 
-## How dyslexia-friendly works
-
-It changes how the agent writes and talks to you, for the whole conversation:
-
-- **Shape**: the main point first, short paragraphs, lists, headings, and a table or example in place of long text.
-- **Words**: sentences of about 15 words, common words, active voice, and jargon explained.
-- **Memory**: facts are restated, not "see above". One question at a time, with numbered choices.
-- **Your writing**: it reads for meaning, works out sound-based spelling, and never corrects or comments on it.
-- **Voice**: short spoken-style replies when you listen instead of read.
-
-It is based on the British Dyslexia Association style guide, Dyslexia Scotland guidance, and reading research. Sources are listed in the skill.
-
 ## Install
 
 Each skill is one folder with a `SKILL.md` file:
 
 - [`skills/differential-learning/SKILL.md`](skills/differential-learning/SKILL.md)
 - [`skills/effective-learning/SKILL.md`](skills/effective-learning/SKILL.md)
-- [`skills/dyslexia-friendly/SKILL.md`](skills/dyslexia-friendly/SKILL.md)
 
 **With the skills CLI**
 
@@ -52,7 +38,6 @@ From the project where you want the skill:
 ```bash
 npx skills add siavashdelkhosh81/learning-skills --skill differential-learning
 npx skills add siavashdelkhosh81/learning-skills --skill effective-learning
-npx skills add siavashdelkhosh81/learning-skills --skill dyslexia-friendly
 ```
 
 **Claude Code**
@@ -62,12 +47,11 @@ git clone https://github.com/siavashdelkhosh81/learning-skills.git
 mkdir -p ~/.claude/skills
 cp -r learning-skills/skills/differential-learning ~/.claude/skills/
 cp -r learning-skills/skills/effective-learning ~/.claude/skills/
-cp -r learning-skills/skills/dyslexia-friendly ~/.claude/skills/
 ```
 
 The same folders can go in `.claude/skills` inside a project, instead of `~/.claude/skills`.
 
-Then ask Claude to help you learn something, or mention "differential learning" or "effective learning". For dyslexia-friendly replies, say you are dyslexic or ask for dyslexia-friendly writing.
+Then ask Claude to help you learn something, or mention "differential learning" or "effective learning".
 
 **Cursor**
 
@@ -77,12 +61,11 @@ Copy a skill folder into `.cursor/skills` in a project, or into `~/.cursor/skill
 mkdir -p .cursor/skills
 cp -r skills/differential-learning .cursor/skills/
 cp -r skills/effective-learning .cursor/skills/
-cp -r skills/dyslexia-friendly .cursor/skills/
 ```
 
 **Claude.ai / Claude desktop app**
 
-Zip the skill folder (`skills/differential-learning`, `skills/effective-learning` or `skills/dyslexia-friendly`) and upload it under Settings → Capabilities → Skills.
+Zip the skill folder (`skills/differential-learning` or `skills/effective-learning`) and upload it under Settings → Capabilities → Skills.
 
 **Other agents**
 

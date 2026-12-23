@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: explain-inflation-short
-expected_outcome: |
-  A short answer that leads with the main point, uses short sentences and common words, maybe a simple chain or list, and asks at most one question.
