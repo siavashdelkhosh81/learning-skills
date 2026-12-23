@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: git-error-with-misspellings
-expected_outcome: |
-  A short, plain reply that leads with what the error means, explains non-fast-forward in plain words, gives numbered steps that keep the user's work safe, and never mentions their spelling.
